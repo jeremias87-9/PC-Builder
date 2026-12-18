@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Guía paso a paso para elegir componentes, revisar la compatibilidad y comparar precios con PC Builder.">
+  <title>Guía | PC Builder</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="PC Builder, inicio">
+        <span class="brand-mark" aria-hidden="true">PC</span>
+        <span>PC BUILDER</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="armador.html">Armador</a>
+        <a href="componentes.html">Componentes</a>
+        <a class="active" aria-current="page" href="guia.html">Guía</a>
+        <a class="nav-cta" href="armador.html#resumen">Mi presupuesto</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container main-content">
+    <section class="guia-uso" id="guia-uso" aria-labelledby="guia-uso-title">
+      <div class="guia-uso-intro">
+        <h1 id="guia-uso-title">Guía de PC Builder</h1>
+        <p>¿Cuánto costaría armar tu PC? Probá con un Ryzen 5, cambiá una pieza y seguí lo que pasa con la compatibilidad y el precio.</p>
+        <p>Para seguir los pasos y mirar tu configuración al mismo tiempo, abrí el armador en otra pestaña.</p>
+        <a class="card-link" href="armador.html#armador" target="_blank" rel="noopener">Abrir el armador en otra pestaña ↗</a>
+      </div>
+      <div class="guia-uso-steps">
+        <details open>
+          <summary>1. Elegí las piezas de tu PC</summary>
+          <div>
+            <p>Entrá al armador y dejá <strong>Cotizar en → Todas las tiendas</strong>. Ya hay una selección inicial. En <strong>Procesador</strong>, elegí <strong>AMD Ryzen 5 7600</strong>. Después, en <strong>Placa madre</strong>, elegí <strong>B650M (AM5 - DDR5)</strong>.</p>
+            <p>Podés cambiar las ocho categorías. Si alguna te resulta nueva, <a href="componentes.html">Componentes</a> explica qué hace cada pieza con una imagen. La fuente, por ejemplo, entrega energía y el gabinete aloja el equipo.</p>
+            <a class="card-link" href="armador.html#armador">Elegir las piezas del ejemplo →</a>
+          </div>
+        </details>
+        <details>
+          <summary>2. Probá qué pasa con una memoria incompatible</summary>
+          <div>
+            <p>Con el Ryzen 5 7600 y la B650M del ejemplo, elegí <strong>8 GB DDR4 3200 MHz</strong>. En <strong>Compatibilidad de tu PC</strong> vas a ver que el procesador coincide con el socket AM5 de la placa, pero esa placa requiere memoria DDR5.</p>
+            <p>Volvé a <strong>Memoria RAM</strong>, elegí <strong>32 GB DDR5 (2 × 16 GB)</strong> y revisá otra vez el panel. El aviso de memoria desaparece. El armador comprueba el socket y el tipo de RAM. Para la potencia de la fuente, el espacio del gabinete y la versión de BIOS, consultá las especificaciones de las piezas.</p>
+            <a class="card-link" href="armador.html#compatibility-panel">Ver el resultado de compatibilidad →</a>
+          </div>
+        </details>
+        <details>
+          <summary>3. Compará las tiendas y elegí una oferta</summary>
+          <div>
+            <p>En la tarjeta del procesador, tocá <strong>Comparar tiendas</strong>. Con todas las tiendas seleccionadas, las publicaciones disponibles aparecen de menor a mayor precio. Fijate en el nombre completo del modelo y en la fecha de consulta. Si elegiste una categoría amplia, como «8 GB DDR4», pueden aparecer marcas diferentes.</p>
+            <p>Para cotizar todo en un solo lugar, elegí <strong>Compra Gamer</strong> o <strong>Maximus</strong> en el filtro. Ese cambio se aplica a todo el armado. Volvé a <strong>Todas las tiendas</strong> para comparar de nuevo. Si preferís otra oferta, tocá <strong>Usar este precio</strong> y mirá cómo cambia tu presupuesto.</p>
+            <a class="card-link" href="armador.html#comparador">Ir al comparador →</a>
+          </div>
+        </details>
+        <details>
+          <summary>4. Confirmá el precio y el stock en la tienda</summary>
+          <div>
+            <p>Tocá <strong>Abrir ficha en…</strong> en una oferta. Se abre la publicación exacta en otra pestaña. Ahí podés confirmar cuánto sale por transferencia o tarjeta, cuánto cuesta el envío y si quedan unidades.</p>
+            <p>Al abrir el HTML o usar GitHub Pages, ves los precios guardados con su fecha. En Windows, si tenés Python 3.9 o posterior e internet, abrí <strong>Iniciar_PC_Builder.bat</strong>. En esa versión, <strong>Actualizar precios de esta pieza</strong> consulta el registro de Seguimiento Gamer para las ofertas de la selección. Si falla la consulta, queda visible el último dato guardado.</p>
+            <a class="card-link" href="armador.html#comparador">Ver las fichas disponibles →</a>
+          </div>
+        </details>
+        <details>
+          <summary>5. Leé y copiá tu presupuesto</summary>
+          <div>
+            <p><strong>Tu presupuesto</strong> suma en pesos las ofertas elegidas. Si aparece <strong>Subtotal · 1 pieza sin cotizar</strong>, todavía falta el precio de una pieza. «Sin stock registrado» indica que la publicación figura sin disponibilidad. «Sin costo adicional» corresponde a una opción que elegiste como incluida, por ejemplo el cooler de fábrica.</p>
+            <p>Con <strong>Copiar configuración</strong> podés pegar en un mensaje la lista de piezas, las tiendas, los precios y los enlaces. Para probar otro armado desde cero, <strong>Restablecer selección</strong> recupera las opciones iniciales. Si querés conservar el primero, copialo antes.</p>
+            <a class="card-link" href="armador.html#resumen">Ver mi presupuesto →</a>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span><strong>PC BUILDER</strong> · Proyecto educativo de informática</span>
+      <span>Precios en pesos argentinos</span>
+    </div>
+  </footer>
+</body>
+</html>
