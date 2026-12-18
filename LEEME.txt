@@ -1,0 +1,25 @@
+PC BUILDER
+
+Para abrir la web, extraé todo el ZIP y abrí index.html.
+
+CÓMO COTIZAR
+En Armador, elegí una tienda o «Todas las tiendas». El precio de cada pieza
+corresponde al modelo y vendedor que ves debajo. «Ver en» abre su publicación.
+En «Comparar tiendas» podés elegir otra oferta con «Usar este precio».
+Las opciones generales (p. ej., RAM de 8 GB) pueden incluir marcas distintas.
+Si falta una cotización, el presupuesto indica cuántas piezas faltan.
+
+ACTUALIZAR EN TU COMPUTADORA
+Con Python 3.9 o posterior e internet, abrí Iniciar_PC_Builder.bat en Windows.
+También podés ejecutar python precios.py. Se abre el armador en el navegador.
+En el comparador, «Actualizar precios de esta pieza» vuelve a consultar el
+registro de Seguimiento Gamer. Las consultas se reutilizan durante cinco minutos.
+Cada tienda puede cambiar de precio antes de que el registro lo refleje.
+Si falla la consulta, se conserva el importe y la fecha de la última lectura.
+La ficha del vendedor muestra su precio final y medios de pago.
+
+VERSIÓN ESTÁTICA / GITHUB PAGES
+Al abrir index.html directamente o alojarlo como web estática se usa el catálogo
+incluido en js/precios.js. Para renovar los importes guardados, ejecutá
+python precios.py --guardar en la carpeta extraída y subí el archivo actualizado.
+El catálogo incluye enlaces a cada ficha de tienda y a su historial de precios.
